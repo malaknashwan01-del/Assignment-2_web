@@ -12,42 +12,53 @@
     <h1>Registration Form</h1>
 
     <form action="#" method="post" enctype="multipart/form-data">
+        <fieldset>
+            <legend>Personal Information</legend>
 
-        <label for="fullname">Full Name:</label><br>
-        <input type="text" id="fullname" name="fullname"  minlength="3">
-        <br><br>
-        
+            <label for="fullname">Full Name:</label><br>
+            <input type="text" id="fullname" name="fullname" minlength="3">
+            <br><br>
+            <label for="birthdate">Date of Birth:</label><br>
+            <input type="date" id="birthdate" name="birthdate" required>
+            <br><br>
 
-        <label for="email">Email:</label><br>
-        <input type="email" id="email" name="email" required>
-        <br><br>
 
-        <label for="password">Password:</label><br>
-        <input type="password" id="password" name="password" required minlength="8">
-        <br><br>
 
-        <label for="birthdate">Date of Birth:</label><br>
-        <input type="date" id="birthdate" name="birthdate" required>
+        </fieldset>
         <br><br>
 
-        <label for="country">Country:</label><br>
-        <select id="country" name="country" required>
-            <option value="">Select your country</option>
-            <option value="jordan">Jordan</option>
-            <option value="palestine">Palestine</option>
-            <option value="egypt">Egypt</option>
-            <option value="saudi">Saudi Arabia</option>
-            <option value="uae">UAE</option>
-        </select>
-        <br><br>
+        <fieldset>
+            <legend>Account Information</legend>
+            <label for="password">Password:</label><br>
+            <input type="password" id="password" name="password" required minlength="8">
+            <br><br>
+            <label for="email">Email:</label><br>
+            <input type="email" id="email" name="email" required>
+            <br>
+        </fieldset>
 
-        <p>Gender:</p>
-        <input type="radio" id="male" name="gender" value="male" required>
-        <label for="male">Male</label>
+        <fieldset>
+            <legend>Location and Gender</legend>
 
-        <input type="radio" id="female" name="gender" value="female">
-        <label for="female">Female</label>
-        <br><br>
+            <label for="country">Country:</label><br>
+            <select id="country" name="country" required>
+                <option value="">Select your country</option>
+                <option value="jordan">Jordan</option>
+                <option value="palestine">Palestine</option>
+                <option value="egypt">Egypt</option>
+                <option value="saudi">Saudi Arabia</option>
+                <option value="uae">UAE</option>
+            </select>
+            <br><br>
+
+            <p>Gender:</p>
+            <input type="radio" id="male" name="gender" value="male" required>
+            <label for="male">Male</label>
+
+            <input type="radio" id="female" name="gender" value="female">
+            <label for="female">Female</label>
+            <br><br>
+        </fieldset>
 
         <p>Interests:</p>
         <input type="checkbox" id="html" name="html" value="html">HTML
@@ -61,26 +72,30 @@
         <input type="checkbox" id="travel" name="travel" value="travel">Travel
         <br>
         <input type="checkbox" id="coding" name="coding" value="coding">Coding
-        
-        <br><br>
 
-        <label for="experience">Experience Level:</label><br>
-        <input type="range" id="experience" name="experience" min="0" max="10" step="2" value="5">
         <br><br>
+        <fieldset>
+            <legend>Profile Details</legend>
+            <label for="experience">Experience Level:</label><br>
+            <input type="range" id="experience" name="experience" min="0" max="10" step="2" value="5">
+            <br><br>
 
-        <label for="profile">Upload Profile Picture:</label><br>
-        <input type="file" id="profile" name="profile" accept="image/*">
-        <br><br>
+            <label for="profile">Upload Profile Picture:</label><br>
+            <input type="file" id="profile" name="profile" accept="image/*">
+            <br><br>
 
-        <label for="bio">Short Bio:</label>
+            <label for="bio">Short Bio:</label>
+            <br>
+            <br>
+            <textarea id="bio" name="bio" rows="10" cols="50" placeholder="Tell us about yourself!!"
+                required></textarea>
+            <br><br>
+
+            <input type="checkbox" id="terms" name="terms" required>
+            <label for="terms">I agree to the terms and conditions</label>
+            <br><br>
+        </fieldset>
         <br>
-        <br>
-        <textarea id="bio" name="bio" rows="10" cols="50" placeholder="Tell us about yourself!!" required></textarea>
-        <br><br>
-
-        <input type="checkbox" id="terms" name="terms" required>
-        <label for="terms">I agree to the terms and conditions</label>
-        <br><br>
 
         <button type="submit">Register</button>
         <button type="reset">Reset</button>
@@ -90,4 +105,3 @@
 </body>
 
 </html>
-
